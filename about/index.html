@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>tqkr61 — About</title>
+  <link rel="stylesheet" href="../res/css/About.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="ambient-layer" aria-hidden="true">
+    <span class="glow-blob blob-a"></span>
+    <span class="glow-blob blob-b"></span>
+  </div>
+  <div class="pointer-glow" id="pointerGlow" aria-hidden="true"></div>
+
+  <header class="nav-shell">
+    <nav class="navbar glass" aria-label="Primary Navigation">
+      <a href="../index.html" class="logo">tayyib</a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="index.html" class="active">About</a></li>
+        <li><a href="../contact/index.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-controls">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle dark and light mode" title="Switch Theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="menu-btn" id="menuBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container about-wrap">
+    <section class="profile-card reveal">
+      <div class="profile-top">
+        <div class="monogram glass">t</div>
+        <div>
+          <span class="eyebrow">PROFILE</span>
+          <h1>Hello, I'm <span class="shine-text">Tayyib</span>.</h1>
+          <p class="age-line" id="ageDisplay">16 years old</p>
+        </div>
+      </div>
+
+      <div class="summary-block">
+        <h2>Interests Summary</h2>
+        <p>
+          Curious about how systems work under the hood—spanning custom PC builds and tuning, Windows, Ubuntu Linux and firmware, Android modding (root, KernelSU, custom ROMs), local AI/LLMs, AI-assisted vibe coding, and networking.
+        </p>
+      </div>
+
+      <div class="pill-list">
+        <span>PC Tuning</span>
+        <span>Linux &amp; Windows</span>
+        <span>Android Modding</span>
+        <span>Local LLMs</span>
+        <span>Vibe Coding</span>
+        <span>Networking</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <div class="footer-bar glass">
+      <span>© <span id="year"></span> tqkr61</span>
+      <a href="../contact/index.html" class="inline-link">Contact →</a>
+    </div>
+  </footer>
+
+  <script src="../res/js/About.js"></script>
+</body>
+</html>

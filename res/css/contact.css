@@ -1,0 +1,119 @@
+@import url("index.css");
+
+.contact-wrap {
+  padding: 68px 0 84px;
+  max-width: 820px;
+}
+
+.section-top.center {
+  text-align: center;
+  margin-bottom: 34px;
+}
+
+.section-top.center h1 {
+  font-size: clamp(2.1rem, 4.8vw, 3.2rem);
+  letter-spacing: -0.04em;
+  line-height: 1.08;
+  margin-bottom: 8px;
+}
+
+.sub-muted {
+  color: var(--muted);
+  font-size: 0.98rem;
+}
+
+.channels {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.channel-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 18px 20px;
+  border-radius: 20px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  text-decoration: none;
+  color: var(--fg);
+  transition: transform 0.24s ease, border-color 0.24s ease;
+}
+
+.channel-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--line-strong);
+}
+
+.channel-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: var(--glass);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.channel-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.channel-meta {
+  display: flex;
+  flex-direction: column;
+}
+
+.channel-meta strong {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.channel-meta small {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+
+.channel-arrow {
+  margin-left: auto;
+  color: var(--muted);
+  font-size: 1.1rem;
+  transition: transform 0.22s ease, color 0.22s ease;
+}
+
+.channel-card:hover .channel-arrow {
+  transform: translate(3px, -3px);
+  color: var(--fg);
+}
+
+.copy-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 20px;
+  border-radius: 18px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.copy-strip code {
+  color: var(--fg);
+  font-weight: 600;
+}
+
+@media (max-width: 620px) {
+  .channels {
+    grid-template-columns: 1fr;
+  }
+
+  .copy-strip {
+    flex-direction: column;
+    text-align: center;
+  }
+}
